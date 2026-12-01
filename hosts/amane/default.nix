@@ -26,6 +26,6 @@ in
   boot.loader.limine.biosDevice = primary-disk;
   disko.devices.disk.main.device = primary-disk;
   networking.hostId = "d453f1a2";
-  system.stateVersion = "26.11";
+  system.stateVersion = "27.05";
   zramSwap.enable = true;
 }

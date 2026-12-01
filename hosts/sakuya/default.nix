@@ -19,6 +19,6 @@ in
 
   boot.loader.limine.biosDevice = primary-disk;
   disko.devices.disk.main.device = primary-disk;
-  system.stateVersion = "26.11";
+  system.stateVersion = "27.05";
   zramSwap.enable = true;
 }

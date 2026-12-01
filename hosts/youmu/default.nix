@@ -23,6 +23,6 @@ in
     limine.enable = lib.mkForce false;
     systemd-boot.enable = true;
   };
-  system.stateVersion = "26.11";
+  system.stateVersion = "27.05";
   zramSwap.enable = true;
 }
