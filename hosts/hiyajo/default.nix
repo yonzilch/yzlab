@@ -13,6 +13,7 @@ in
     ./hardware.nix
     ../../modules/options/dn42.nix
     ../../modules/options/komari-agent.nix
+    ../../modules/optional/podman.nix
     ../../modules/optional/terminal-implement.nix
     ../../modules/optional/www.nix
     ../../modules/optional/zfs.nix
