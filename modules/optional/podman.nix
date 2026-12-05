@@ -1,15 +1,15 @@
-_: {
+{ ... }: {
   virtualisation = {
     containers = {
       containersConf.settings = {
         containers.dns_servers = [
-          # These are Maleware Blocking DNS Servers
+          # Malware-blocking DNS servers
           # Cloudflare
           "1.1.1.2"
           "1.0.0.2"
           "2606:4700:4700::1112"
           "2606:4700:4700::1002"
-          # quad9
+          # Quad9
           "9.9.9.9"
           "149.112.112.112"
           "2620:fe::fe"
@@ -17,7 +17,7 @@ _: {
         ];
       };
       enable = true;
-      storage.settings = {
+      storage.rootful.settings = {
         storage.driver = "zfs";
         storage.graphroot = "/var/lib/containers/storage";
         storage.runroot = "/run/containers/storage";
