@@ -5,6 +5,8 @@ _: {
       Resolve = {
         DNSOverTLS = "opportunistic";
         Domains = [ "~." ];
+        LLMNR = "no";
+        MulticastDNS = "no";
         FallbackDNS = [
           # CloudFlare servers
           "1.1.1.1#cloudflare-dns.com"
