@@ -4,9 +4,9 @@ _: {
   # to connect postgres
   virtualisation.oci-containers.containers."postgres" = {
     pull = "newer";
-    image = "postgres:18-alpine";
+    image = "docker.io/postgres:18-alpine";
     environment = {
-      "POSTGRES_PASSWORD" = "TjdTUwz7xENuxz3kW1HmgPaswkpMXXIC";
+      "POSTGRES_PASSWORD" = "xxxxxx";
     };
     volumes = [
       "postgres:/var/lib/postgresql:rw"
