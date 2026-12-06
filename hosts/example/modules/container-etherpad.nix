@@ -10,7 +10,7 @@
   };
 
   virtualisation.oci-containers.containers."etherpad" = {
-    image = "etherpad/etherpad:latest";
+    image = "docker.io/etherpad/etherpad:latest";
     environment = {
       "NODE_ENV" = "production";
     };
