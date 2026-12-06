@@ -1,6 +1,7 @@
-_: {
+{ ... }:
+{
   virtualisation.oci-containers.containers."excalidraw-frontend" = {
-    image = "alswl/excalidraw:v0.18.0-fork-b3";
+    image = "docker.io/alswl/excalidraw:v0.18.1-fork-b2";
     environment = {
       "VITE_APP_BACKEND_V2_GET_URL" = "https://excalidraw-storage.example.com/api/v2/scenes/";
       "VITE_APP_BACKEND_V2_POST_URL" = "https://excalidraw-storage.example.com/api/v2/scenes/";
@@ -9,9 +10,10 @@ _: {
       # alswl's fork specific environment variables
       "VITE_APP_HTTP_STORAGE_BACKEND_URL" = "https://excalidraw-storage.example.com/api/v2";
       "VITE_APP_STORAGE_BACKEND" = "http";
+      "PUBLIC_URL" = "https://draw.example.com";
     };
     ports = [
-      "127.0.0.1:28090:80/tcp"
+      "127.0.0.1:9013:80/tcp"
     ];
     dependsOn = [
       "excalidraw-storage"
@@ -23,26 +25,26 @@ _: {
   };
 
   virtualisation.oci-containers.containers."excalidraw-storage" = {
-    image = "alswl/excalidraw-storage-backend:v2023.11.11";
+    image = "docker.io/alswl/excalidraw-storage-backend:v2023.11.11";
     environment = {
-      "PORT" = "8081";
+      "PORT" = "8080";
       "GLOBAL_PREFIX" = "/api/v2";
-      "STORAGE_URI" = "redis://keydb:6379"; # or valkey
+      "STORAGE_URI" = "redis://valkey:6379";
       "LOG_LEVEL" = "warn";
       "BODY_LIMIT" = "50mb";
     };
     ports = [
-      "127.0.0.1:31974:8081/tcp"
-    ];
-    dependsOn = [
-      "keydb" # or valkey
+      "127.0.0.1:9014:8080/tcp"
     ];
   };
 
   virtualisation.oci-containers.containers."excalidraw-room" = {
-    image = "excalidraw/excalidraw-room:sha-49bf529";
+    image = "docker.io/alswl/excalidraw-room-go:v0.1.0";
+    environment = {
+      "PORT" = "8080";
+    };
     ports = [
-      "127.0.0.1:58481:80/tcp"
+      "127.0.0.1:9015:8080/tcp"
     ];
   };
 }
