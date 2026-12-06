@@ -1,28 +1,28 @@
-_: {
+{ ... }: {
   boot = {
     kernelParams = [
-      # 禁用透明大页 (THP)
+      # Disable Transparent Huge Pages (THP)
       "transparent_hugepage=never"
     ];
     kernel.sysctl = {
-      # 内存超额分配
+      # Memory overcommit
       "vm.overcommit_memory" = 1;
 
-      # 减少 swap 使用 (内存数据库应尽量留在 RAM)
+      # Reduce swap usage (in-memory databases should stay in RAM whenever possible)
       "vm.swappiness" = 1;
 
-      # TCP 连接队列优化 (高并发场景)
+      # Optimize TCP connection queues for high-concurrency workloads
       "net.core.somaxconn" = 65535;
       "net.ipv4.tcp_max_syn_backlog" = 8192;
 
-      # TCP 快速回收和重用 (提高连接复用率)
+      # Enable TCP time-wait reuse and reduce the FIN timeout
       "net.ipv4.tcp_tw_reuse" = 1;
       "net.ipv4.tcp_fin_timeout" = 30;
     };
   };
 
   virtualisation.oci-containers.containers."valkey" = {
-    image = "valkey/valkey:latest";
+    image = "docker.io/valkey/valkey:latest";
     volumes = [
       "valkey:/data"
     ];
