@@ -1,0 +1,14 @@
+{
+	"data": "ENC[AES256_GCM,data:slD62gltZfO3WX2HM3OgQ+Q9XuWj0DSrc1AwoMZu2L3KHHVxgWDDykxtvc1JZbobjqR+tGdKsmbeZHtnaikj7Mi6GX5KfbriSnL0aucpAkX5CESrTY94/+cQ809wekfbMkluJlIRVyYkyLNSdPC5DnNuNSFVAzqP3Jq6Vqp/RJm2p/x2tj4uoy11jyqVDiWdU9YHVNWvkoLQPwN13YC5vO0IXyq8C0c74kLhucrygpC9rju9khEC2FoxsPK2v4pqPuuzXYk1TfumwX7S19SZEh2pYI6OaTF50VidCopulAv1MyVBW+YDY/daiWqbu/pTdMJUaEHINXgM+iArRljuntKQDo3ICy2M3JUote9NIJ2eWDokMK0nAKMxCRID3hiZGCRzFm8D4cGcHJwof8DuB+AIjSXvte2Z+MsqbwyETYKv9y29mzpr0Tudl7rtZrUuDeTCrMz9cft7my+jv75L34xbh24dEPuBQvE7s1h1gfoo2ICdcQ+9/8zV/oPWULpImD5u7gF70GAKFmdKwa+A9z3HM408IIJeLquGE/K11KTxVPUIs8mtKJHhr9zsv9Wn0NjqjzuG8bMz775bM7eX0mews8fDI5xtORzOjHK94L9smdJT5Paak2+SjXe307O73MiEhx+hCnHRftblvSH43vH+n1RnwHK8WoAeTSQXQfvA8bMgmOmLk01LtbKWXQNtl4ay+8cAwqGapdf6Be8piE2J9ZlfMOJ7dFZrcP/MiqNgoBhmeXrzydFxp4eeHGxE4nnIjB92IDYrn+HGwqiMWtkwKv5SQqKZnAjxUrl67JROfbwESc2W6UCmYk82RYGPXGRrFACln+CCcR0dYtyA6vr55j68CCnZQmhHXDHsb1crD480LunhqPmDb5bxRA3NbL/1AMl3U9WxcNNSeJyi02f9nqEv7toTSabe+O98pnmwDVqi3dgl9rBGGDzjbUlSqmwY9r4i5lFovVrtsR478EiXfFsivR4mmIHT5eg3FchJ4cXF0EwgBEi0R0uE+F/bBNivO6Io1mIEVsvUCwJWqPB0u6WPXUZB0AKvK0lstP2QGRiuL3DNgf5EzUOtfeYiHzgse74BC1r8id5deQ==,iv:J/Ugn74JilsPbzxfB8peADIgOsZoF7c0PRYGj1z2wCk=,tag:0aycBu3cJvWyulujuGj28Q==,type:str]",
+	"sops": {
+		"age": [
+			{
+				"enc": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBtVmpaZzBZZlVRQzJVMVpL\nbFFNbnRGL1dKNlEyajk1ZmJNbVU0STBqaUUwCk93OWM5R3lyV0wvb2lqQkEvZllr\nRU01Rmd0RkNEMzlUa3pnNm1WWnVwYXMKLS0tIG43VVRxRjlseDVrb0d1SXVLZmxU\najZJejJVbHZYaUtKWmxhS1hnS0tFVFkKVLR7g3vWHP388LH3e5IYDxr4HgESR7o5\nr5B+uZXQKFy8PqUgBcLubavwh9wT2RGOLGXsfgmdXFeOymmhxNXUig==\n-----END AGE ENCRYPTED FILE-----\n",
+				"recipient": "age1yzce0p359lc6lfg087l3mvj0yrqd4x9526yyvnj2qet6t3ufnuns8f6rel"
+			}
+		],
+		"lastmodified": "2026-12-06T08:33:00Z",
+		"mac": "ENC[AES256_GCM,data:3rhclRAjpMnBn0lETkzF7oWuBsANCC95fZiIUna5nxwxNlcrlncFY631ymklQUEaOuizoPilOdvdqx+djFQf8Q7jLTIJUcVXmsMbhXsYcU+EAWAwkm1i7oTXM6nR0wDhc49/BcQhSQNVDkwmF10Pdt8mIzMB/PPyIT9WVFbhJ7A=,iv:gmJIvKaTjmAIwmpxTAhwExZqn/mXdBMeWW0sNIZhDCs=,tag:+fNBjTQs3Au0m2tbyPCYfg==,type:str]",
+		"version": "3.13.3"
+	}
+}
