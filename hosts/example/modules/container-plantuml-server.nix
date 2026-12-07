@@ -1,6 +1,6 @@
 _: {
   virtualisation.oci-containers.containers."plantuml-server" = {
-    image = "plantuml/plantuml-server:jetty";
+    image = "docker.io/plantuml/plantuml-server:jetty";
     environment = {
       # Base URL / subpath. The value becomes the URL subpath name.
       # If not set, Jetty deploys at root path /
