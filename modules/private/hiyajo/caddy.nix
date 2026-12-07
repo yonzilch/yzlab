@@ -1,14 +1,111 @@
+{ pkgs, ... }:
 {
-	"data": "ENC[AES256_GCM,data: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,iv:8/nGGj225yPnbcBMmydysKGlL3cH1Z1ClXtk9F8x+q0=,tag:+X3icg+cOy0yUgvSg9/Hmw==,type:str]",
-	"sops": {
-		"age": [
-			{
-				"enc": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBUZ0d0MTVSWDVCQ1pkZ00z\nODdPWHcwNk5keUFJRGZmVUl5ZU5HZFJvdlVJCldsNUVUWUhaY3JVN2h6TFlhNzNX\nbTlsczFDZnhZaWtCSFBDT29XcUtqeEkKLS0tIDVyKzZaRDZPN1pHZi84QURmSnlz\nOHV6S0UwYnlUQkNMMVRNS0lmMDlCb1kKsr8EwITo+jQj/iAq1WjtiUt0i5/qdAEU\nxnZ32fZJkXplJ1WZ2bqKjkG3x6qqizByrEPy0VazF1/zLV3HLHrdRg==\n-----END AGE ENCRYPTED FILE-----\n",
-				"recipient": "age1yzce0p359lc6lfg087l3mvj0yrqd4x9526yyvnj2qet6t3ufnuns8f6rel"
-			}
-		],
-		"lastmodified": "2026-12-07T02:48:04Z",
-		"mac": "ENC[AES256_GCM,data:ZsdmfbDfnf3VcnznRGnSwKJhRV1q2bFEyKl+a5WlOk9d0gxx0B5NYb5xdvtwhS8buazTmUbx5poilD9cyOAldjSAGk5goWim6xkNvz6/WXDMUBL+bgi+O5P+JVlfGaSD54EtTz5FJil19xryhO4osePfSoj6mZoJUHoUD/wdWdA=,iv:QSCDHytWq50b/NeUU6e8wt3M5b4viS1z8grEo/mqoCY=,tag:/jdPaqFYNtJVPjTejz1mSg==,type:str]",
-		"version": "3.13.3"
-	}
+  environment.etc."caddy/self-sign.crt" = {
+    mode = "0755";
+    text = ''
+      -----BEGIN CERTIFICATE-----
+      MIIByTCCAW+gAwIBAgIQAKHhgXo/+CdwFplGoE8GHTAKBggqhkjOPQQDAjAWMRQw
+      EgYDVQQDDAtleGFtcGxlLmNvbTAeFw0yNTA5MjEwNzE4NTdaFw0zNTA5MTkwNzE4
+      NTdaMBYxFDASBgNVBAMMC2V4YW1wbGUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+      AQcDQgAEPXkr7caFwq7x0BjsletPTxVwivnUkfMml7EgcVtfaf6CayPIdF+SfkQF
+      sSXKeQjT6ynzTIwrHqYbJivA2TBgmqOBnjCBmzAdBgNVHQ4EFgQURMlwLfm7p+Yw
+      qPY8hcuqAk6l2AAwDgYDVR0PAQH/BAQDAgSwMAwGA1UdEwEB/wQCMAAwOwYDVR0l
+      BDQwMgYIKwYBBQUHAwIGCCsGAQUFBwMBBggrBgEFBQcDAwYIKwYBBQUHAwQGCCsG
+      AQUFBwMIMB8GA1UdIwQYMBaAFETJcC35u6fmMKj2PIXLqgJOpdgAMAoGCCqGSM49
+      BAMCA0gAMEUCIQCRPGjvHVa7v5BKenKVUVttq7dZytS52coH/s8pRJ6+RwIgBeWR
+      kG2jz7k9IjF1E3zOUWLfPWV/E5krjM1ieqpXFAU=
+      -----END CERTIFICATE-----
+    '';
+  };
+  environment.etc."caddy/self-sign.key" = {
+    mode = "0755";
+    text = ''
+      -----BEGIN PRIVATE KEY-----
+      MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQguN4Zzhyet8yZJi3S
+      7XhZtTDnR609q4PISJQuZtJ0l/agCgYIKoZIzj0DAQehRANCAAQ9eSvtxoXCrvHQ
+      GOyV609PFXCK+dSR8yaXsSBxW19p/oJrI8h0X5J+RAWxJcp5CNPrKfNMjCsephsm
+      K8DZMGCa
+      -----END PRIVATE KEY-----
+    '';
+  };
+
+  services.caddy = {
+    enable = true;
+    configFile = pkgs.writeText "Caddyfile" ''
+      {
+        auto_https disable_certs
+        servers {
+           max_header_size 10240MB
+         }
+      }
+      draw.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:9013
+      }
+      cyberchef.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        root * ${pkgs.cyberchef}/share/cyberchef
+        file_server
+      }
+      drawio.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:28099
+      }
+      element.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        root * ${pkgs.element-web}
+        file_server
+      }
+      excalidraw-storage.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:9014
+      }
+      excalidraw-room.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:9015
+      }
+      it-tools.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:46137
+      }
+      lg.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:55000
+      }
+      md.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:8866
+      }
+      pad.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:9001
+      }
+      pdf.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        root * ${pkgs.bentopdf}
+        file_server
+      }
+      tool.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:57489
+      }
+      transfer.yzlab.eu.org {
+        encode zstd
+        tls /etc/caddy/self-sign.crt /etc/caddy/self-sign.key
+        reverse_proxy 127.0.0.1:37592
+      }
+    '';
+  };
 }
