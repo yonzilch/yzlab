@@ -1,5 +1,5 @@
 # Set hostname environment
-hostname := `hostname`
+hostname := `hostnamectl hostname`
 
 @anywhere input:
     # Perform nixos-anywhere install
