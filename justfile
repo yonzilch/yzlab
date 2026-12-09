@@ -33,7 +33,7 @@ hostname := `hostnamectl hostname`
     # Perform remote deploy action (remote builder)
     sed -i "/^\s*hostname[[:space:]]*=[[:space:]]*\"/s/\"\(.*\)\"/\"{{ input }}\"/" ./flake.nix ; git add . ; nixos-rebuild switch --flake .#{{ input }} --build-host root@{{ input }} --target-host root@{{ input }} -v
 
-@dac:
+@dea:
     # Decrypt all
     ls modules/private/**/* | xargs -n 1 sops decrypt -i
 
@@ -41,7 +41,7 @@ hostname := `hostnamectl hostname`
     # Decrypt
     ls modules/private/{{ input }}/* | xargs -n 1 sops decrypt -i
 
-@eac:
+@ena:
     # encrypt all
     ls modules/private/**/* | xargs -n 1 sops encrypt -i
 
