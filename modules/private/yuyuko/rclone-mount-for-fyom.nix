@@ -1,0 +1,14 @@
+{
+	"data": "ENC[AES256_GCM,data:usw6sAJDWJ2B6m10wtYpcow7b4BHNWcNHega4Y60yoeJbt45unHao1wR45/xTKroTrVGdjIg3GddbgVSf/facC0c/dcyX7mWMQVqssdSC1qWmKFul48Ax+1LeupY699uMBFo8RMcK8MBN5ajL2IaV7nVL21gmopj0th+40wkJvy5I/ihEXWzXZ/Dz5RLoLm+PoQvwObk7uu7j4F18xvo1AjE+s+clH5zkCU09dyXh5yoTSoo071bX7TpnwaHlYsGRVdL10XhJfMS3R8cI/WYyIAK9hKkXCBhG3193mxDaJIuEzAJbUXJ9X/X+5ITsB4mT1RrHRFMoQkapQYkYJmAF9RPnC5hiHXRdTRmRn+fktmlxKO/RzzAsijNeH4YWE0QAa2mriz9rGAQXYG0ZYx7EB3qDt4+VaF/lQ8uhFy6WZxJbtmehVEXas2ouvVOnx31CLVFQMiq6lKswfoiSx/SGhnbgs4BBJasuQ6FUWUzXXhsOCjVkIJDaXttImf3frujqD4R/e4xbBpVemrH3S/7Sl+4uhmVUCeXx44xblFRNa4rCyma1UP/MA4/p+GC7Xs8jcOT1UhhAybZtJ4JSk2RvNMcTg9a7IrAUWIcWkybJwloaa1X/kgCURVl3HllWK4AenLMLoknbLKyla4kY/414DlXodTgj0ESNOJ7+azYoVEZsv0itRHd85IlDdQLnipxrvXKpzmzMkhOtmZRJKZqn7A1QbFeHfsfAzjCP3Gy9oraFlmLmUK12E+Xd8iWci2Q4Yhdt2wmRGcE6vuTcueZy47e0Af3MCt7tIWdIpYuo0qJLHuB+1c6seeu5221kCAd+TChlUKsUefVo6KUIJoBV7XyfTDjveA7wYkfxEyUyN/pAZXDPwzX9RDqwRKmRpIKX082iP1bTFoZd7fj7wm/niWN2fvzE1l10EpBFvXOfWJdwXL95InA4XGCoGdM12YV7y0ukTq2Jy5FQHATnFeNp22Dz4C9inIvfi435v6gycjYFxhiTsT0RCCNCzwKR9s90vKRjrNCn4mA3Dfc0KssM7iZ+HIPTiR5HuA5xmPjztVtnk0tdDVYfJAf2jXb+x3/SY+hhYWM3jGpyRJCRfxlYpXXsTXaVTphs3j3NAIZ02Pk/em11AzPA52wdDQymMbjdyz78AsGdCP5TjvhQCvjWgCZa37kk6Asus+m+oBu4W9W0JJkjFMDgR04Cl/CHDNAiY8pPFBWwsvjlKkoUod6uwOSO8kaS1DMca1LRK+ahDMsqI01p7H0oA==,iv:TfvevJu1XOclltGp4zPi6GY/CqzpEMuJpbTSDonswXo=,tag:n2VamTb+LA9OR3W9ICu8tw==,type:str]",
+	"sops": {
+		"age": [
+			{
+				"enc": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBvd01jYUJtRS9BS05iMUtI\nMmhIaU1yY0xQajJrZldiZjJlOVE3dm9vUVVFCkc0TEdzMWZaeW8va3pLMTdiS2gr\ndHJ2RjhjbVFJNHBrSzM1LzNZVDAwTkEKLS0tIHAyOGpKLzl6dVg3a1I4UzZzd2Qy\nMWpCMVA3bi9xRG9xeDlDc3R1YVhqMWsKnHv7VencfJefiYBuafDMXxvkQMp+jsQC\nbnxPgsxD1pvZnuRz4Oihai9+OqeSDwt55yNgzHM9ftXt5P8FflWMVQ==\n-----END AGE ENCRYPTED FILE-----\n",
+				"recipient": "age1yzce0p359lc6lfg087l3mvj0yrqd4x9526yyvnj2qet6t3ufnuns8f6rel"
+			}
+		],
+		"lastmodified": "2026-12-10T10:24:59Z",
+		"mac": "ENC[AES256_GCM,data:aSn2oKGPUYVeeecKGgW1JS9T4aKASgwkJztFj2cdGyvF8M0zTaQL0VjEOrnldbV4JpTsmSzNHZzyjFMluOdgRhbNDiuDuadPkxoM/alFUBloxvcR8h3q1kn5xpNVCIMjCli8ERsLmkizc5+dogf17VpAhWb2hCc1wV25dcTBNHk=,iv:NI7jar1BbOhEoABtx5+HEYMgjXRPdfsPr6CZbv1FGgw=,tag:MUiB0ztwBWJgsoG/igK9LA==,type:str]",
+		"version": "3.13.3"
+	}
+}
