@@ -12,6 +12,7 @@ in
     ./disko.nix
     ./hardware.nix
     ../../modules/optional/terminal-implement.nix
+    ../../modules/options/fyom.nix
     ../../modules/options/komari-agent.nix
   ]
   ++ ls ../../modules/private/${hostname}
