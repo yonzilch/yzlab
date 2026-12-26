@@ -5,10 +5,10 @@
 }:
 stdenvNoCC.mkDerivation rec {
   pname = "fyom";
-  version = "v26.12.24";
+  version = "v26.12.26";
   src = fetchurl {
-    url = "https://github.com/fyom-org/fyom/releases/download/v26.12.24/fyom-server-26.12.24-linux-amd64.tar.gz";
-    sha256 = "sha256-rkRhv9ouY5ZcjIN1+kaCR5WhNx+ix0yFlKv5mnjJ0/g=";
+    url = "https://github.com/fyom-org/fyom/releases/download/v26.12.26/fyom-server-26.12.26-linux-amd64.tar.gz";
+    sha256 = "sha256-HtG56bCI8JTvmYptXr/vyzXoLCK1LvvaqT/XMg27gvY=";
   };
   unpackPhase = ''
     tar xf ${src}
