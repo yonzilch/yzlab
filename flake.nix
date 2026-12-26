@@ -12,8 +12,6 @@
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
 
-    hermes-agent.url = "github:NousResearch/hermes-agent";
-
     nixfmt-rs = {
       url = "github:Mic92/nixfmt-rs";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -21,14 +19,10 @@
 
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    nixvim.url = "github:nix-community/nixvim/nixos-26.05";
-
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    yonos.url = "github:yonzilch/yonos";
   };
 
   outputs =
